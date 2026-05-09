@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(-45deg, #000000, #1a0000, #000000, #330000);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    color:#fff;
+}
+
+@keyframes gradientMove{
+    0%{ background-position:0% 50%; }
+    50%{ background-position:100% 50%; }
+    100%{ background-position:0% 50%; }
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+}
+
+.logo{
+    background:#222;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.menu{
+    display:flex;
+    gap:40px;
+    background:#222;
+    padding:12px 30px;
+    border-radius:30px;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:red;
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    margin-top:40px;
+}
+
+.header h1{
+    font-size:32px;
+}
+
+.header p{
+    color:#ccc;
+    max-width:650px;
+    margin:10px auto;
+}
+
+/* TIMELINE */
+.timeline{
+    position:relative;
+    width:90%;
+    margin:80px auto;
+}
+
+/* CENTER LINE */
+.timeline::before{
+    content:'';
+    position:absolute;
+    left:50%;
+    width:5px;
+    height:100%;
+    background:red;
+    transform:translateX(-50%);
+}
+
+/* ROW */
+.row{
+    display:flex;
+    justify-content:space-between;
+    margin:80px 0;
+    position:relative;
+}
+
+/* DOT */
+.center-dot{
+    position:absolute;
+    left:50%;
+    top:50%;
+    width:20px;
+    height:20px;
+    background:red;
+    border-radius:50%;
+    transform:translate(-50%,-50%);
+}
+
+/* CONNECTOR */
+.line{
+    position:absolute;
+    top:50%;
+    width:120px;
+    height:3px;
+    background:red;
+}
+
+.left-line{ right:50%; }
+.right-line{ left:50%; }
+
+/* CARD */
+.card{
+    width:35%;
+    background:#222;
+    padding:25px;
+    border-radius:15px;
+    border:2px solid red;
+    text-align:center;
+    position:relative;
+    animation:float 4s ease-in-out infinite;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px red;
+}
+
+/* ICON */
+.icon{
+    position:absolute;
+    top:-20px;
+    left:50%;
+    transform:translateX(-50%);
+    background:#000;
+    border:2px solid red;
+    border-radius:50%;
+    padding:8px;
+}
+
+/* FLOAT */
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+}
+
+/* SCROLL ANIMATION */
+.hidden{
+    opacity:0;
+    transform:translateY(50px);
+    transition:1s;
+}
+
+.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .row{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:80%;
+        margin:20px 0;
+    }
+
+    .line{display:none;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <div class="logo">Franza Leenin S.</div>
+    <div class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html" >About</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<!-- HEADER -->
+<div class="header">
+    <h1>Educational Background</h1>
+    <p>
+    My educational background my unwavering commitment tp lifelong learning and personal development in order to achieve in my chosen field.
+    </p>
+</div>
+
+<!-- TIMELINE -->
+<div class="timeline">
+
+    <!-- ROW 1 -->
+    <div class="row hidden">
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>University of Opol Misamis Oriental College</h3>
+            <p>Bachelor of Science in Information Technology</p>
+            <p>S.Y. 2018-2023</p>
+            <p>Opol St. Misamis Oriental</p>
+        </div>
+
+        <div class="center-dot"></div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>University of Opol Misamis Oriental College</h3>
+            <p>Senior High School</p>
+            <p>S.Y. 2016-2018</p>
+            <p>Opol St. Misamis Oriental</p>
+        </div>
+
+        <div class="line left-line"></div>
+        <div class="line right-line"></div>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="row hidden">
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Atty. Orlando S. Rimondo NHS</h3>
+            <p>Junior High School</p>
+            <p>S.Y. 2012-2015</p>
+            <p>Bulua, Cagayan De Oro City</p>
+        </div>
+
+        <div class="center-dot"></div>
+
+        <div class="card">
+            <div class="icon">🎓</div>
+            <h3>Igpit Elementary School</h3>
+            <p>S.Y. 2008-2012</p>
+            <p>Opol St. Misamis Oriental</p>
+        </div>
+
+        <div class="line left-line"></div>
+        <div class="line right-line"></div>
+    </div>
+
+</div>
+
+<script>
+// SCROLL REVEAL
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add("show");
+        }
+    });
+});
+
+document.querySelectorAll('.hidden').forEach(el=>observer.observe(el));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skills</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(-45deg, #2d1111, #080808, #2d1515, #1b0606);
+    background-size: 400% 400%;
+    animation: gradientMove 10s ease infinite;
+    color:#fff;
+    overflow-x:hidden;
+}
+
+
+@keyframes gradientMove{
+    0%{ background-position:0% 50%; }
+    50%{ background-position:100% 50%; }
+    100%{ background-position:0% 50%; }
+}
+
+/* NAV */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 60px;
+}
+
+.logo{
+    background:#2b2b2b;
+    padding:10px 20px;
+    border-radius:20px;
+}
+
+.menu{
+    display:flex;
+    gap:40px;
+    background:#2b2b2b;
+    padding:12px 30px;
+    border-radius:30px;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+}
+
+.menu a:hover{
+    color:red;
+}
+
+/* HEADER */
+.header{
+    text-align:center;
+    margin-top:20px;
+}
+
+.header h2{
+    font-size:28px;
+}
+
+.header p{
+    color:#ccc;
+    max-width:700px;
+    margin:10px auto;
+}
+
+/* TITLE BUTTON */
+.title-box{
+    text-align:center;
+    margin:20px 0;
+}
+
+.title-box span{
+    border:2px solid red;
+    padding:6px 15px;
+    border-radius:8px;
+}
+
+/* MAIN CARD */
+.card{
+    width:85%;
+    margin:20px auto;
+    padding:30px;
+    background:#2b2b2b;
+    border-radius:20px;
+    border:6px solid red;
+    box-shadow:0 0 25px rgba(255,0,0,0.4);
+}
+
+/* SKILL ROW */
+.skill{
+    display:flex;
+    align-items:center;
+    margin:25px 0;
+    gap:20px;
+}
+
+/* ICON */
+.skill img{
+    width:45px;
+    height:45px;
+    object-fit:contain;
+}
+
+/* TEXT */
+.skill span{
+    width:120px;
+    font-size:16px;
+}
+
+/* BAR */
+.bar{
+    flex:1;
+    height:20px;
+    background:#000;
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* PROGRESS */
+.progress{
+    height:100%;
+    width:0;
+    background:#3f7ae0;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    padding-right:10px;
+    transition:2s ease;
+}
+
+/* % TEXT */
+.percent{
+    font-size:13px;
+    color:#fff;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Franza Leenin S.</div>
+    <div class="menu">
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="skills.html" style="color:red;">Skills</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+
+<div class="header">
+    <h2>My Skills</h2>
+    <p>
+    In a recent graduate and aspiring web developer with a strong desire to broaden my technological knowledge and a keen interest in crafting both visually appealing designs and seamless website functionality
+    </p>
+</div>
+
+<div class="title-box">
+    <span>Programming/Library Skills</span>
+</div>
+
+<div class="card">
+
+    <div class="skill">
+        <img src="react.png">
+        <span>ReactJS</span>
+        <div class="bar">
+            <div class="progress" data-width="43%">
+                <span class="percent">43%</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <img src="html5.png">
+        <span>HTML5</span>
+        <div class="bar">
+            <div class="progress" data-width="88%">
+                <span class="percent">88%</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <img src="css.png">
+        <span>CSS3</span>
+        <div class="bar">
+            <div class="progress" data-width="62%">
+                <span class="percent">62%</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <img src="javascript.png">
+        <span>Javascript</span>
+        <div class="bar">
+            <div class="progress" data-width="32%">
+                <span class="percent">32%</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <img src="javapics.png">
+        <span>Java</span>
+        <div class="bar">
+            <div class="progress" data-width="28%">
+                <span class="percent">28%</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="skill">
+        <img src="mysql.png">
+        <span>Mysql</span>
+        <div class="bar">
+            <div class="progress" data-width="22%">
+                <span class="percent">22%</span>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<script>
+// ANIMATION
+window.onload = () => {
+    document.querySelectorAll('.progress').forEach(bar => {
+        bar.style.width = bar.getAttribute('data-width');
+    });
+};
+</script>
+
+</body>
+</html>
